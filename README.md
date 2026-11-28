@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Belal 👋
 
-<!--
-**balelmohemad53/balelmohemad53** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & Data Science student at Horus University (class of 2028), focused on data analysis and machine learning.
 
-Here are some ideas to get you started:
+## Skills
+Python · SQL · Power BI · Excel · Pandas · Scikit-learn · Streamlit · Java
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- **HR-Analytics-PowerBI**: HR analytics dashboard built in Power BI
+- **FAANG-Stocks-Market-Overview**: EDA, Power BI report and a Streamlit ML app for FAANG stocks
+- **Electric-Vehicles-Data-Analysis**: data analysis of electric vehicles
+- **Excel-Sales-Performance-Dashboard**: interactive sales performance dashboard in Excel
+
+## Currently
+Completed the Machine Learning Specialization (DeepLearning.AI, Stanford Online) and an Advanced Data Analytics training at NTI. Looking for a summer 2027 internship.
+
+📫 [LinkedIn](https://www.linkedin.com/in/belal-mohamed-96674528b)
